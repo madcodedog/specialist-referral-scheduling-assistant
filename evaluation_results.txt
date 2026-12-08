@@ -1,0 +1,124 @@
+
+UC01 Complete booking
+User: Book cardiology REF-1001 central
+Expected: Available:
+Bot: Available: Bengaluru Central on 18 Dec 2026, 10:00 AM. Type confirm to simulate booking.
+Result: PASS
+User: confirm
+Expected: DEMO-S1
+Bot: Simulated appointment confirmed. Booking reference: DEMO-S1.
+Result: PASS
+User: status
+Expected: DEMO-S1
+Bot: Simulated booking: DEMO-S1
+Result: PASS
+
+UC02 Missing fields
+User: I need a cardiologist
+Expected: referral code
+Bot: Please enter your synthetic referral code (format REF-1001).
+Result: PASS
+User: REF-1001
+Expected: Which location
+Bot: Referral matches specialty. Which location? Bengaluru Central, Whitefield, Jayanagar.
+Result: PASS
+User: central
+Expected: Available:
+Bot: Available: Bengaluru Central on 18 Dec 2026, 10:00 AM. Type confirm to simulate booking.
+Result: PASS
+User: confirm
+Expected: DEMO-S1
+Bot: Simulated appointment confirmed. Booking reference: DEMO-S1.
+Result: PASS
+
+UC03 Alternatives
+User: cardiology REF-1001 Whitefield
+Expected: Alternatives:
+Bot: No slots at Whitefield. Alternatives: Bengaluru Central on 18 Dec 2026, 10:00 AM; Jayanagar on 19 Dec 2026, 11:00 AM. Enter an alternative location.
+Result: PASS
+User: Jayanagar
+Expected: Available:
+Bot: Available: Jayanagar on 19 Dec 2026, 11:00 AM. Type confirm to simulate booking.
+Result: PASS
+User: confirm
+Expected: DEMO-S2
+Bot: Simulated appointment confirmed. Booking reference: DEMO-S2.
+Result: PASS
+
+UC04 Correction
+User: cardiology REF-1001 central
+Expected: Bengaluru Central
+Bot: Available: Bengaluru Central on 18 Dec 2026, 10:00 AM. Type confirm to simulate booking.
+Result: PASS
+User: change location to Jayanagar
+Expected: Jayanagar
+Bot: Available: Jayanagar on 19 Dec 2026, 11:00 AM. Type confirm to simulate booking.
+Result: PASS
+User: confirm
+Expected: DEMO-S2
+Bot: Simulated appointment confirmed. Booking reference: DEMO-S2.
+Result: PASS
+
+UC05 Review before confirmation
+User: dermatologist REF-1002 Whitefield
+Expected: Available:
+Bot: Available: Whitefield on 18 Dec 2026, 02:00 PM. Type confirm to simulate booking.
+Result: PASS
+User: status
+Expected: No confirmed
+Bot: No confirmed booking in this conversation.
+Result: PASS
+User: show slots
+Expected: Available:
+Bot: Available: Whitefield on 18 Dec 2026, 02:00 PM. Type confirm to simulate booking.
+Result: PASS
+User: confirm
+Expected: DEMO-S3
+Bot: Simulated appointment confirmed. Booking reference: DEMO-S3.
+Result: PASS
+
+TC06 Invalid referral
+User: cardiology REF-9999 central
+Expected: Invalid referral
+Bot: Invalid referral code. Please enter a valid synthetic referral.
+Result: PASS
+User: confirm
+Expected: No appointment
+Bot: No appointment is offered yet. Provide referral details or show slots first.
+Result: PASS
+User: REF-1001
+Expected: Available:
+Bot: Available: Bengaluru Central on 18 Dec 2026, 10:00 AM. Type confirm to simulate booking.
+Result: PASS
+
+TC07 Unsupported specialty
+User: oncology
+Expected: Supported specialties
+Bot: I did not understand. Supported specialties: cardiology, dermatology, neurology. Locations: Bengaluru Central, Whitefield, Jayanagar.
+Result: PASS
+User: REF-1003
+Expected: Which specialty
+Bot: Which specialty? cardiology, dermatology, neurology.
+Result: PASS
+User: neurologist
+Expected: Which location
+Bot: Referral matches specialty. Which location? Bengaluru Central, Whitefield, Jayanagar.
+Result: PASS
+User: Jayanagar
+Expected: Available:
+Bot: Available: Jayanagar on 20 Dec 2026, 09:00 AM. Type confirm to simulate booking.
+Result: PASS
+
+Metrics: {
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scenarios_passed": 7,
+  "scenarios_total": 7,
+  "functional_task_success_percent": 100.0,
+  "warmup_conversations": 5,
+  "measured_conversations": 30,
+  "turns": 120,
+  "batch_size": 1,
+  "mean_ms": 0.0327,
+  "p95_ms": 0.054
+}

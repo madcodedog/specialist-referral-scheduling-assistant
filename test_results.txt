@@ -1,0 +1,20 @@
+test_01_booking (test_system.ScenarioTests.test_01_booking) ... ok
+test_02_missing (test_system.ScenarioTests.test_02_missing) ... ok
+test_03_alternatives (test_system.ScenarioTests.test_03_alternatives) ... ok
+test_04_correction (test_system.ScenarioTests.test_04_correction) ... ok
+test_05_review (test_system.ScenarioTests.test_05_review) ... ok
+test_06_invalid (test_system.ScenarioTests.test_06_invalid) ... ok
+test_07_unsupported (test_system.ScenarioTests.test_07_unsupported) ... ok
+test_08_isolation (test_system.ScenarioTests.test_08_isolation) ... ok
+test_09_conflict (test_system.ScenarioTests.test_09_conflict) ... ok
+test_10_mismatch_correction (test_system.ScenarioTests.test_10_mismatch_correction) ... ok
+test_11_empty (test_system.ScenarioTests.test_11_empty) ... ok
+test_12_alias (test_system.ScenarioTests.test_12_alias) ... ok
+test_13_reset (test_system.ScenarioTests.test_13_reset) ... ok
+test_14_decline (test_system.ScenarioTests.test_14_decline) ... ok
+test_15_unknown_correction (test_system.ScenarioTests.test_15_unknown_correction) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.004s
+
+OK
