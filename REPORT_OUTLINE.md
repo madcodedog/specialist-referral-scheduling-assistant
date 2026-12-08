@@ -34,7 +34,7 @@ Run `python -m unittest discover -s tests -v` and `python evaluate.py`. Record e
 | Sriviveka S | NLU and application integration: nlu.py, app.py, validation.py | [fill] | [fill] | [fill] |
 | Rajeev Singla | Dialogue management: dialogue.py, state.py | [fill] | [fill] | [fill] |
 | Akanksha Shrivastava | Referral and scheduling: backend.py, data/*.json | [fill] | [fill] | [fill] |
-| Binaya Kumar Lenka | Evaluation and testing: evaluate.py; participation pending | [fill only if verified] | [fill] | [fill] |
+| Binaya Kumar Lenka | Evaluation and testing: evaluate.py;  | [fill only if verified] | [fill] | [fill] |
 
 Record actual work only. Shared responsibilities: architecture, testing, documentation, recording. Faculty guidance required if fourth member remains unavailable. GitHub link: [insert]. Stream institutional link: [insert]. Suggested 16-minute recording: 1-minute intro, 3.5 minutes per member, 1-minute conclusion; each member runs their own module/test and explains a challenge. Verify faculty access.
 
