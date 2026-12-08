@@ -383,7 +383,4 @@ Architecture, testing, documentation and demonstration are shared project respon
 ## References and acknowledgement
 
 1. BITS Pilani WILP, *Assignment 1 — Conversational AI: Build and Evaluate a Task-Oriented Conversational AI System — Phase I*, Group 2.
-2. Python Software Foundation, [Python standard library documentation](https://docs.python.org/3/library/).
-3. Python Software Foundation, [Regular expression operations](https://docs.python.org/3/library/re.html), [Data classes](https://docs.python.org/3/library/dataclasses.html), [Unit testing](https://docs.python.org/3/library/unittest.html), [Time access and conversions](https://docs.python.org/3/library/time.html).
-
-Generative AI (ChatGPT) was used to assist with code development, testing and technical documentation. The application was executed and evaluated in BITS Prayogshala.
+The application was executed and evaluated in BITS Prayogshala.
