@@ -135,4 +135,4 @@ The Phase I application uses fixed English aliases, deterministic dialogue rules
 - BITS Pilani WILP, *Assignment 1 — Conversational AI: Build and Evaluate a Task-Oriented Conversational AI System — Phase I*, Group 2.
 - [Python standard library documentation](https://docs.python.org/3/library/).
 
-Generative AI (ChatGPT) was used to assist with code development, testing and technical documentation. The application was executed and evaluated in BITS Prayogshala.
+The application was executed and evaluated in BITS Prayogshala.
