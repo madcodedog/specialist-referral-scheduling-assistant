@@ -1,0 +1,6 @@
+[
+ {"id":"S1","specialty":"cardiology","location":"Bengaluru Central","when":"18 Dec 2026, 10:00 AM"},
+ {"id":"S2","specialty":"cardiology","location":"Jayanagar","when":"19 Dec 2026, 11:00 AM"},
+ {"id":"S3","specialty":"dermatology","location":"Whitefield","when":"18 Dec 2026, 02:00 PM"},
+ {"id":"S4","specialty":"neurology","location":"Jayanagar","when":"20 Dec 2026, 09:00 AM"}
+]
